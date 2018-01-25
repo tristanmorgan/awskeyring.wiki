@@ -28,3 +28,8 @@ To assume a role, use an MFA or both you need to run the "token" command to retr
 
     awskeyring token ACCOUNT [ROLE] [MFA]
 
+To just open up the AWS Console (web page) with your default browser simply run...
+
+    awskeyring console ACCOUNT
+
+It requires permissions to run getFederationToken and getSigninToken and will try to use the session token if you have one.
