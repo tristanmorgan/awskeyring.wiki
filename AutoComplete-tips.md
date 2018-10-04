@@ -4,7 +4,7 @@ Autocomplete that can be installed with:
 
 To set your environment easily the following bash function helps:
 
-    awsenv() { eval "$(awskeyring env $1)"; }
+    awsenv() { eval "$(awskeyring env $@)"; }
 
 And if you want autocompletion for the environment function try the following:
 
