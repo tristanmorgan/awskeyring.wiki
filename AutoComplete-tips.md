@@ -13,7 +13,7 @@ And if you want autocompletion for the environment function try the following:
     }
     complete -F _awsenv_comp awsenv
 
-Related to autocomplete is autocorrection. if you have Thor 0.20-.3 or later and did_you_mean 1.0.3 and later installed and you make a typo you will get a helpful suggestion as to what should have been typed.
+Related to autocomplete is autocorrection. If you have Thor 0.20.3 with did_you_mean 1.0.3 installed and you make a typo you will get a helpful suggestion as to what should have been typed.
 
     $ awskeyring halp
     Could not find command "halp".
