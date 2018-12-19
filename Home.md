@@ -16,6 +16,10 @@ Next you need to add Keys to the keychain.
 
 You can script adding keys by providing them with arguments but the interactive prompt will catch them too.
 
+Adding roles allows you to assume roles including across account too.
+
+    awskeyring add-role ROLE 
+
 ## Using Credentials
 
 The basic way of using credentials is to take the output of the "env" command and use that to set your environment. A quick way is to run the following to do this in a single command.
@@ -37,3 +41,7 @@ To just open up the AWS Console (web page) with your default browser simply run.
     awskeyring console ACCOUNT
 
 It requires permissions to run getFederationToken and getSigninToken and will try to use the session token if you have one.
+
+For more details on a command you can ask the built in help function.
+
+    awskeyring help token
