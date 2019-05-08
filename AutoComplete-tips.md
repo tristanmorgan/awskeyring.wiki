@@ -18,3 +18,11 @@ Related to autocomplete is autocorrection. If you have Thor 0.20.3 with did_you_
     $ awskeyring halp
     Could not find command "halp".
     Did you mean?  "help"
+
+Also the short forms of commands won't appear in the suggestions for autocomplete but the options and help messages will work for them. (-v, init, adr, con, ls, lsr, rm, rmr, rmt, rot, tok, up)
+
+    $ awskeyring help rmr
+    Usage:
+      awskeyring remove-role ROLE
+
+    Removes a ROLE from the keyring
