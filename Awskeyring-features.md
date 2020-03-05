@@ -47,3 +47,5 @@
 * internationalisation
 
 * permissive license
+
+* and a cool [logo](https://raw.githubusercontent.com/servian/awskeyring/master/awskeyring-144.png)
