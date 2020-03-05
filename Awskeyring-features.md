@@ -28,6 +28,8 @@
 
 * inline help
 
+* version update notification
+
 * man page
 
 * online wiki
