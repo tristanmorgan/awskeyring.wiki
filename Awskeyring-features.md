@@ -1,0 +1,43 @@
+* encrypted storage of credentials
+
+* autocompletion (without Bash functions)
+
+* Open the Console from the CLI
+
+* short and long commands (ls and list)
+
+* did-you-mean suggestions
+
+* notification of ageing credentials
+
+* rotation of credentials
+
+* can set environment variable
+
+* can call external programs with creds
+
+* can be a credential_process for AWS SDK (ruby/python/go)
+
+* can be embedded as a library
+
+* can generate STS tokens.
+
+* can use MFA devices
+
+* can assume roles
+
+* inline help
+
+* man page
+
+* online wiki
+
+* auditable source code
+
+* 100% API documentation
+
+* Test coverage
+
+* internationalisation
+
+* permissive license
