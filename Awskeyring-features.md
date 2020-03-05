@@ -2,6 +2,8 @@
 
 * autocompletion (without Bash functions)
 
+* input suggestions
+
 * Open the Console from the CLI
 
 * short and long commands (ls and list)
@@ -25,6 +27,8 @@
 * can use MFA devices
 
 * can assume roles
+
+* input validation
 
 * inline help
 
