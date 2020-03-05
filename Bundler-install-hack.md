@@ -5,4 +5,3 @@ One way to install a gem (not just this one) without needing to sudo it in, is t
     gem 'awskeyring'
 
 Then you can run `bundle install --without development --binstubs --path=~/.bundle/vendor` should install the gems to the vendor path and drop an executable in the '~/bin' folder.
- 

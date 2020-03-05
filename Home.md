@@ -18,7 +18,7 @@ You can script adding keys by providing them with arguments but the interactive 
 
 Adding roles allows you to assume roles including across account too.
 
-    awskeyring add-role ROLE 
+    awskeyring add-role ROLE
 
 ## Using Credentials
 
