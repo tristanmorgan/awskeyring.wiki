@@ -28,6 +28,8 @@
 
 * can assume roles
 
+* can import credentials from the ~/.aws/credentials file
+
 * input validation
 
 * inline help
