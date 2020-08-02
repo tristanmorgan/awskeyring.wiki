@@ -2,6 +2,16 @@
 
 Running the awskeyring command without arguments will display a list of commands available.
 
+## Install
+
+To install you will need Xcode CLI tools. This is because Ruby needs to compile native bindings to connect to the Keychain. if you don't already have Xcode install the cli tools can be installed with the following command.
+
+    $ xcode-select --install
+
+Then to install with a _binstub_ in your home directory add ~/bin to your PATH variable and run the following.
+ 
+    $ gem install awskeyring --user-install --bindir ~/bin
+
 ## Setup
 
 First step is to create your macOS Keychain to store your AWS Access Keys into.
