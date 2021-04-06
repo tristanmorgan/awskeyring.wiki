@@ -1,3 +1,17 @@
+# Awskeyring
+
+![Awskeyring](https://raw.githubusercontent.com/servian/awskeyring/main/awskeyring-144.png)
+
+* [![Build Status](https://travis-ci.com/servian/awskeyring.svg?branch=main)](https://travis-ci.com/servian/awskeyring)
+* [![Gem Version](https://badge.fury.io/rb/awskeyring.svg)](https://badge.fury.io/rb/awskeyring)
+* [![license MIT](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://opensource.org/licenses/MIT)
+* [![All Downloads](https://ruby-gem-downloads-badge.herokuapp.com/awskeyring?type=total)](https://rubygems.org/gems/awskeyring)
+* [![Version Downloads](https://ruby-gem-downloads-badge.herokuapp.com/awskeyring?label=downloads-current-version)](https://rubygems.org/gems/awskeyring)
+* [![Documentation](https://img.shields.io/badge/yard-docs-brightgreen.svg)](https://www.rubydoc.info/gems/awskeyring)
+
+Awskeyring is a small tool to manage AWS account keys in the macOS Keychain. It has
+grown to incorporate a lot of [features](https://github.com/servian/awskeyring/wiki/Awskeyring-features).
+
 # General Usage
 
 Running the awskeyring command without arguments will display a list of commands available.
