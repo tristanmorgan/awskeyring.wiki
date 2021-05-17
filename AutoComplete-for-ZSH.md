@@ -4,6 +4,7 @@ Awskeyring implements autocompletion functions internally but with ZSH this need
 
     _awskeyring() {
       export COMP_LINE="$BUFFER"
+      export COMP_POINT="$(echo -n $COMP_LINE | wc -m)"
       compadd $(/usr/local/bin/awskeyring awskeyring "${words[-1]}" "${words[-2]}")
     }
 
