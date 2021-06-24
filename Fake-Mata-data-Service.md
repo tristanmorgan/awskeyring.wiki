@@ -18,6 +18,22 @@ The run the following:
      set :port, 80
     end
 
+    get '/' do
+      'latest'
+    end
+
+    get '/latest/'
+      'meta-data'
+    end
+
+    get '/latest/meta-data/' do
+      'iam'
+    end
+
+    get '/latest/meta-data/iam/' do
+      'security-credentials'
+    end
+
     get ‘/latest/meta-data/iam/security-credentials/’ do
      ‘awskeyring’
     end
