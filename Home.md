@@ -62,7 +62,7 @@ Alternatively you can run a single command with the environment variables set. A
 
 To assume a role, use an MFA or both you need to run the "token" command to generate a time limited token (that will be saved into the keychain until it expires) before running the "env" command.
 
-    $ awskeyring token ACCOUNT [ROLE] [MFA]
+    $ awskeyring token ACCOUNT [ROLE] [CODE]
 
 To just open up the AWS Console (web page) with your default browser simply run...
 
