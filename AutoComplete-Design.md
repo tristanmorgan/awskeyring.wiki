@@ -1,4 +1,4 @@
-Autocomplete needs to parse the current command line and try to work out what would be the expected next input. in Bash the command line is passed as an environment variable COMP_LINE. the current cursor position is passed as COMP_POINT, but the application is also is called with the current filed and the previous one.
+Autocomplete needs to parse the current command line and try to work out what would be the expected next input. in Bash the command line is passed as an environment variable COMP_LINE. the current cursor position is passed as COMP_POINT, but the application is also is called with the current argument and the previous one.
 
     awskeyring console personal --no-token --path cloudformation 
                  |        |       |         |         |
@@ -16,6 +16,8 @@ Autocomplete needs to parse the current command line and try to work out what wo
 
 In the following examples we can assume the COMP_POINT is the length of COMP_LINE.
 
+### Example 1
+
     awskeyring con
                  |
           sub_command
@@ -26,6 +28,8 @@ To complete commands we are called with the following:
     ENV['COMP_LINE'] = 'awskeyring con'
 
 Because this is the first parameter it is assumed to need completion from the list of commands.
+
+### Example 2
 
     awskeyring console perso
                 |        |
@@ -38,6 +42,8 @@ this results in the call:
     ENV['COMP_LINE'] = 'awskeyring console perso'
 
 This scenario is where we can identify the sub command 'console' and from its signature it requires an 'account' so we return a list of accounts to complete "personal"
+
+### Example 3
 
     awskeyring console personal --no
                  |        |       |
@@ -52,6 +58,8 @@ leading to:
 
 Here, we have identified the sub_command and it only has one parameter so we must now be looking for optional flags, so we lookup the different flags available for this sub_command and complete it with '--no-token'.
 
+### Example 4
+
     awskeyring console personal --no-token --path clou 
                  |        |       |         |       |
           sub_command(1)  |       |         |       |
@@ -64,4 +72,4 @@ Finally:
     AwskeyringCommand.autocomplete('clou', '--path')
     ENV['COMP_LINE'] = 'awskeyring console personal --no-token --path clou'
 
-In this one the previous field was a flag '--path' and that expects a path (in the aws console) to open so the list of paths is returned filtered by the prefix given.
+In this one the previous field was a flag '--path' and that requires a path (in the aws console) to open so the list of paths is returned, filtered by the prefix given.
