@@ -8,6 +8,8 @@
 
 * short and long commands (ls and list)
 
+* Partial name matching for parameters ("acc" will match "account")
+
 * did-you-mean suggestions
 
 * notification of ageing credentials
