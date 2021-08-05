@@ -26,3 +26,11 @@ Also the short forms of commands won't appear in the suggestions for autocomplet
       awskeyring remove-role ROLE
 
     Removes a ROLE from the keyring
+
+Finally, Awskeyring will also search for matching prefixes for commands, accounts and roles. If the prefix supplied on the command line matches only one then it will be considered valid.
+
+    $ awskeyring he he he
+    Usage:
+      awskeyring help [COMMAND]
+    
+    Describe available commands or one specific command
