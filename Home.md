@@ -22,6 +22,10 @@ To install you will need Xcode CLI tools. This is because Ruby needs to compile 
 
     $ xcode-select --install
 
+If you are running with an ARM based (M1 Mac) you will also need to run the FFI install with an extra parameter:
+
+    $ gem install --user-install ffi -- --enable-libffi-alloc
+
 Then to install with a _binstub_ in your home directory add ~/bin to your PATH variable and run the following.
  
     $ gem install awskeyring --user-install --bindir ~/bin
