@@ -4,11 +4,22 @@ Awskeyring has been created to also be used as a Gem (ruby Library) that can be 
 
 ## Example snippet
 
-A short example is taking an array of AWS credentials and outputing a string that exports them for your console to interpret.
+One example of using Awskeyring as a credential_provider to the AWS-SDK's STS Client.
 
+    require 'awskeyring/credential_provider'
 
-    def put_env_string(cred)
-      env_var = Awskeyring::Awsapi.get_env_array(cred)
-      env_var.each { |var, value| puts "export #{var}=\"#{value}\"" }
-      Awskeyring::Awsapi::AWS_ENV_VARS.each { |key| puts "unset #{key}" unless env_var.key?(key) }
-    end
+    client = Aws::STS::Client.new(
+      credentials: Awskeyring::CredentialProvider.new("company-acc")
+    )
+
+Another example is to open the AWS console in your browser with access keys from you environment.
+
+    login_url = Awskeyring::Awsapi.get_login_url(
+      key: ENV['AWS_ACCESS_KEY_ID'],
+      secret: ENV['AWS_SECRET_ACCESS_KEY'],
+      token: ENV['AWS_SESSION_TOKEN'],
+      path: 'ec2/v2',
+      user: ENV['USER']
+    )
+    pid = Process.spawn("open \"#{login_url}\"")
+    Process.wait pid
