@@ -22,7 +22,7 @@ The run the following:
       'latest'
     end
 
-    get '/latest/'
+    get '/latest/' do
       'meta-data'
     end
 
@@ -34,6 +34,7 @@ The run the following:
       'security-credentials'
     end
 
+    # sets the name used in the path underneath.
     get ‘/latest/meta-data/iam/security-credentials/’ do
      ‘awskeyring’
     end
