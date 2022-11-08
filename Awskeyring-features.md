@@ -46,7 +46,7 @@
 
 * 100% API documentation
 
-* 95%+ Test coverage
+* 100% Test coverage
 
 * internationalisation
 
