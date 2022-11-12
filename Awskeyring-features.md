@@ -34,6 +34,8 @@
 
 * input validation
 
+* output test for tty
+
 * inline help
 
 * version update notification
