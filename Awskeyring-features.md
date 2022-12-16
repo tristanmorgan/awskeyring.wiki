@@ -54,4 +54,4 @@
 
 * permissive license
 
-* and a cool [logo](https://raw.githubusercontent.com/servian/awskeyring/master/awskeyring-144.png)
+* and a cool [logo](https://raw.githubusercontent.com/tristanmorgan/awskeyring/master/awskeyring-144.png)
