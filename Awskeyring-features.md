@@ -32,6 +32,8 @@
 
 * can import credentials from the ~/.aws/credentials file
 
+* can decode an account_id from an access_key_id
+
 * input validation
 
 * output test for tty
