@@ -12,10 +12,16 @@ The run the following:
     require ‘sinatra’
     require ‘awskeyring’
     require ‘awskeyring/awsapi’
+    require 'securerandom'
 
     configure do
      set :bind, ‘169.254.169.254’
      set :port, 80
+    end
+
+    # IMDSv2
+    put '/latest/api/token' do
+      SecureRandom.base64(30)
     end
 
     get '/' do
