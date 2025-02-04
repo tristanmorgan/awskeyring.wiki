@@ -34,6 +34,8 @@
 
 * can decode an account_id from an access_key_id
 
+* can generate fake credentials for testing
+
 * input validation
 
 * output test for tty
