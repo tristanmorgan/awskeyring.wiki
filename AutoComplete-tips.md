@@ -4,12 +4,12 @@ Autocomplete that can be installed with:
 
 To set your environment easily the following bash function helps:
 
-    awsenv() { eval "$(awskeyring env $@)"; }
+    awsenv() { eval "$(awskeyring env ${@:-$AWS_ACCOUNT_NAME})"; }
 
 And if you want autocompletion for the environment function try the following:
 
     _awsenv_comp() {
-      COMPREPLY=( $(compgen -W "$(awskeyring list) --no-token --unset" -- "${COMP_WORDS[COMP_CWORD]}" ))
+      COMPREPLY=( $(compgen -W "$(awskeyring list) --no-token --unset --test" -- "${COMP_WORDS[COMP_CWORD]}" ))
     }
     complete -F _awsenv_comp awsenv
 
